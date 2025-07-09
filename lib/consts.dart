@@ -1,0 +1,1 @@
+const String GEMINI_API_KEY = "AIzaSyBxxufpm6HYPoTWHzoBROB2zoIJm0Za0Cs";

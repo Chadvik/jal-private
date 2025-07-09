@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1097482807783",
+    "project_id": "flutter-chat-app-6b7bf",
+    "storage_bucket": "flutter-chat-app-6b7bf.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097482807783:android:feebb3409c7b69f974f542",
+        "android_client_info": {
+          "package_name": "com.example.jal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa5AZOY4SzLW86sB8_lc7JHc61gJlzHhE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097482807783:android:92804ed8da1c6d3674f542",
+        "android_client_info": {
+          "package_name": "com.example.lets_discuss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa5AZOY4SzLW86sB8_lc7JHc61gJlzHhE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
